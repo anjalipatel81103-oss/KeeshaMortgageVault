@@ -1,0 +1,45 @@
+
+/* Website Common Style */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* Website Brand */
+.navbar-brand {
+    color: #d4af65 !important;
+    font-weight: bold;
+}
+
+/* Navigation Links */
+.navbar .nav-link {
+    color: white !important;
+}
+
+.navbar .nav-link:hover {
+    color: #d4af65 !important;
+}
+
+/* Main Content */
+main {
+    min-height: 400px;
+    padding: 40px;
+}
+
+/* Footer */
+footer {
+    background-color: #102c4c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+    main {
+        padding: 25px 20px;
+    }
+}

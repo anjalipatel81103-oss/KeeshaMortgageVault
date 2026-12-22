@@ -1,0 +1,55 @@
+
+{% extends 'website/base.html' %}
+
+{% block title %}
+Home | Keesha Mortgage Vault
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>Welcome to Keesha Mortgage Vault</h1>
+
+    <p>
+        We help you find the right mortgage solution
+        for your home and financial needs.
+    </p>
+
+    <h2>Our Mortgage Services</h2>
+
+    <p>
+        Explore mortgage options and get guidance
+        for your home financing journey.
+    </p>
+
+    <!-- Main Website Links -->
+    <div class="mt-4">
+
+        <a href="{% url 'mortgage_options' %}"
+           class="btn btn-primary m-2">
+            Mortgage Options
+        </a>
+
+        <a href="{% url 'calculator' %}"
+           class="btn btn-success m-2">
+            Affordability Calculator
+        </a>
+
+        <a href="{% url 'consultation' %}"
+           class="btn btn-warning m-2">
+            Book a Consultation
+        </a>
+
+        <a href="{% url 'contact' %}"
+           class="btn btn-secondary m-2">
+            Contact Us
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}
+
+
