@@ -1,0 +1,14 @@
+{% extends "website/base.html" %}
+
+{% block content %}
+<h1>{{ option.title }}</h1>
+
+<p>{{ option.short_description }}</p>
+
+<div>
+    {{ option.detailed_information }}
+</div>
+
+<a href="{% url 'mortgage_list' %}">Back to Mortgage Options</a>
+
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends "website/base.html" %}
+
+{% block content %}
+<h1>Mortgage Options</h1>
+
+{% for option in options %}
+    <div>
+        <h2>{{ option.title }}</h2>
+        <p>{{ option.short_description }}</p>
+        <a href="{% url 'mortgage_detail' option.pk %}">View Details</a>
+    </div>
+{% empty %}
+    <p>No mortgage options are currently available.</p>
+{% endfor %}
+
+{% endblock %}
